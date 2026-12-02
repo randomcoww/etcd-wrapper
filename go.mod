@@ -3,7 +3,7 @@ module github.com/randomcoww/etcd-wrapper
 go 1.26.0
 
 require (
-	filippo.io/age v1.3.2
+	filippo.io/age v1.4.0
 	github.com/minio/minio-go/v7 v7.4.1
 	github.com/stretchr/testify v1.12.1
 	go.etcd.io/etcd/api/v3 v3.7.4
